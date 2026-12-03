@@ -1,0 +1,4 @@
+groovyyoyo
+
+=== EXPECTED ===
+55
